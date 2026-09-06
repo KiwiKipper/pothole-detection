@@ -1,0 +1,21 @@
+# Large raw data - not tracked in git
+/data/
+development/videos/
+
+# Training runs / model weights (large binaries)
+Code/runs/
+Code/new-model/
+*.pt
+*.onnx
+*.engine
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db

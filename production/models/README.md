@@ -1,0 +1,1 @@
+"download best.pt from Releases", not the .pt itself

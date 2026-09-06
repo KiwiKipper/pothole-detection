@@ -1,0 +1,7 @@
+path: C:/Users/jackd/Desktop/pothole-project/dataset/Pothole.v1i.yolov11 # dataset root dir
+train: train/images # train images (releative to 'path')
+val: valid/images # val images (releative to 'path')
+
+# Classes
+names:
+  0: pothole

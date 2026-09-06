@@ -1,0 +1,5 @@
+ultralytics
+open-gopro[gui]
+opencv-python
+opencv-stubs
+asyncio
