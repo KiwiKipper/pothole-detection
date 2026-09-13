@@ -1,7 +1,0 @@
-path: C:/Users/jackd/Desktop/pothole-project/dataset/RDD_SPLIT # dataset root dir
-train: train/images # train images (releative to 'path')
-val: val/images # val images (releative to 'path')
-
-# Classes
-names:
-  0: pothole

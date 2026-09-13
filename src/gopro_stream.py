@@ -1,3 +1,9 @@
+"""Live GoPro webcam stream over USB into OpenCV.
+
+Turns a wired GoPro into a webcam via its HTTP API (the camera exposes it on its own
+USB network address), opens the UDP stream with OpenCV and shows frames. Early
+experiment from the real-time idea; the project now processes recorded rides instead.
+"""
 import os
 os.environ["OPENCV_FFMPEG_CAPTURE_OPTIONS"] = "fflags;nobuffer|flags;low_delay|probesize;32"
 import cv2    

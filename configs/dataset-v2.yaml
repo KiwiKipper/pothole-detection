@@ -1,0 +1,7 @@
+path: data/datasets/RDD_SPLIT # relative to the repo root
+train: train/images # train images (relative to 'path')
+val: val/images # val images (relative to 'path')
+
+# Classes
+names:
+  0: pothole

@@ -1,0 +1,7 @@
+path: data/datasets/Pothole.v1i.yolov11 # relative to the repo root
+train: train/images # train images (relative to 'path')
+val: valid/images # val images (relative to 'path')
+
+# Classes
+names:
+  0: pothole
